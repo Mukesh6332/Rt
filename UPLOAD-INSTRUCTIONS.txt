@@ -1,0 +1,9 @@
+MPD SOLLUTIONS SEO WEBSITE PACKAGE
+
+1. Upload index.html and all 7 additional .html pages to the same website root folder (usually public_html).
+2. Upload sitemap.xml and robots.txt to that same root folder.
+3. Keep the existing logo.png in the same root folder if your homepage uses it.
+4. In Google Search Console, verify https://www.mpdsollutions.in/ and submit https://www.mpdsollutions.in/sitemap.xml.
+5. Use URL Inspection to request indexing for the homepage and the new pages.
+
+Important: Google chooses whether to show sitelinks and how many. This structure gives Google clear, crawlable pages and internal links, but cannot guarantee 6 or 7 sitelinks or a ranking position. Keep the content accurate and update it when services/projects change.
